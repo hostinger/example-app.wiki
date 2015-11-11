@@ -1,7 +1,7 @@
 # web server
 server_tokens   off;
 
-# additionally headers   
+# headers   
 X-XSS-Protection "1; mode=block"  
 X-Frame-Options SAMEORIGIN always  
 X-Content-Type-Options nosniff   
